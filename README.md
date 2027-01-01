@@ -63,14 +63,14 @@ The following images show some predictions made using the GUI, including both co
 
 ### Correct Predictions
 
-![Correct prediction 1](screenshots/gui1.png)
-![Correct prediction 2](screenshots/gui2.png)
-![Correct prediction 3](screenshots/gui3.png)
-![Correct prediction 4](screenshots/gui4.png)
+<img src="screenshots/gui1.png" width="250">
+<img src="screenshots/gui2.png" width="250">
+<img src="screenshots/gui3.png" width="250">
+<img src="screenshots/gui4.png" width="250">
 
 ### Incorrect Prediction
 
-![Incorrect prediction](screenshots/gui5.png)
+<img src="screenshots/gui5.png" width="250">
 
 ## Training the Network
 
